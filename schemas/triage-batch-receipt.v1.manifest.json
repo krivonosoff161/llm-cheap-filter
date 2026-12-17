@@ -4,7 +4,7 @@
   },
   "bound_file_digest_semantics": "sha256_lf_normalized_text_v1",
   "bound_files": {
-    ".github/workflows/tests.yml": "048d4090c3d010f4f90e3285adcb39d19dbf9262286b075d597adda5d7a937ac",
+    ".github/workflows/tests.yml": "207fdb0a7f45658838990c3c458d13197f6ba8398deea0b7fa4f82579dac7567",
     "README.md": "acf1f6ffd5caba73a23faf4af5917012a52363d16642a0997bf19a14b4d66225",
     "component.yaml": "a40adcbef8bd08bc465c214e411e40ff8c0ffa9abe1a6a3c6920fd03a17baf30",
     "docs/triage-batch-receipt.md": "6b6bdd00480f59b3ef7fa901cba1dba8d23ccfa441e233c3e0ea1ac6150643d4",
