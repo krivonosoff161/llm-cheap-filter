@@ -92,13 +92,16 @@ and drift.
 
 ```bash
 python -m pip install llm-cheap-filter==0.2.0
-python -m pip install "agentic-security-harness[filter]==1.4.0"
+python -m pip install "agentic-security-harness[filter]==1.14.2"
 ```
 
 For editable development use `python -m pip install -e .[dev]`. Requires **Python 3.9+**.
 CI builds and installs the exact wheel on Ubuntu and Windows. Published Harness `v1.4.0`
-exposes it through the passive `filter` extra. Installing the package never calls a provider
-or activates caller-supplied model functions.
+first exposed it through the passive `filter` extra; current Harness `1.14.2`
+retains the exact 0.2.0 pin. Installing the package never calls a provider or
+activates caller-supplied model functions. See the
+[Harness companion guide](https://github.com/krivonosoff161/agentic-security-harness/blob/v1.14.2/docs/companion-extensions.md)
+and [package extras](https://github.com/krivonosoff161/agentic-security-harness/blob/v1.14.2/pyproject.toml).
 
 ---
 

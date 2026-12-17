@@ -102,7 +102,8 @@ def test_install_docs_bind_public_package_and_passive_extra() -> None:
     for text in (readme, roadmap):
         assert "Harness `v1.4.0`" in text
         assert "passive `filter` extra" in text
-    assert "agentic-security-harness[filter]==1.4.0" in readme
+    assert "agentic-security-harness[filter]==1.14.2" in readme
+    assert "current Harness `1.14.2`" in readme
     assert "llm-cheap-filter==0.2.0" in readme
     assert "never calls a provider" in readme
     assert "standalone" in roadmap

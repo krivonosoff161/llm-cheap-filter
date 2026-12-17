@@ -10,7 +10,9 @@ cross-repository phases belong to the
 - Kind: `support_adapter`.
 - Integration: `standalone`; Harness does not discover or invoke this package as an extension.
 - Package: public distribution `llm-cheap-filter==0.2.0`. Published Harness `v1.4.0`
-  exposes it through the passive `filter` extra; Harness still does not invoke caller-supplied
+  first exposed it through the passive `filter` extra; current Harness `1.14.2`
+  retains the exact pin in its [package extras](https://github.com/krivonosoff161/agentic-security-harness/blob/v1.14.2/pyproject.toml).
+  Harness still does not invoke caller-supplied
   model functions.
 - Python: `>=3.9`.
 - Platforms: Linux and Windows are both supported and tested in CI.
